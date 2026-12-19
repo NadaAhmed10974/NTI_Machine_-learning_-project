@@ -36,16 +36,16 @@ Project Workflow
 ## Results & Visualizations
 
 ### Correlation Heatmap
-![Correlation Heatmap](results/correlation_heatmap.png)
+![Correlation Heatmap](results/correlation_heatmap%20(1).png)
 
 ### Target Distribution
-![Target Distribution](results/target_distribution.png)
+![Target Distribution](results/Target%20class%20distribution.png)
 
 ### Numerical Feature Distributions
 ![Numerical Feature Distributions](results/numerical_feature_distributions.png)
 
 ### Features vs Target
-![Features vs Target](results/features_vs_target.png)
+![Features vs Target](results/features_vs_target.png.jpeg)
 
 ## Machine Learning Models
 
