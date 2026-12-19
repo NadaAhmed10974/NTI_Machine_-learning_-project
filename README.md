@@ -33,25 +33,21 @@ Project Workflow
 7. Data Preprocessing
 8. Machine Learning Model Training
 9. Model Evaluation and Comparison
-
-
- ## Results & Visualizations
+## Results & Visualizations
 
 ### Correlation Heatmap
 ![Correlation Heatmap](results/correlation_heatmap.png)
 
-### Outliers Distribution
-![Outliers Distribution](results/outliers_distribution.png)
-
 ### Target Distribution
 ![Target Distribution](results/target_distribution.png)
 
-### Feature Distributions
-![Feature Distributions](results/feature_distributions.png)
+### Numerical Feature Distributions
+![Numerical Feature Distributions](results/numerical_feature_distributions.png)
 
-### Feature Distribution by Disposition
-![Feature Distribution by Disposition](results/feature_by_disposition.png)
-Machine Learning Models
+### Features vs Target
+![Features vs Target](results/features_vs_target.png)
+
+## Machine Learning Models
 
 Machine learning models were trained and evaluated as part of the classification task.
 
