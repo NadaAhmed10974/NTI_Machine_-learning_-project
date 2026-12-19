@@ -42,8 +42,7 @@ Project Workflow
 ![Target Distribution](results/Target%20class%20distribution.png)
 
 ### Numerical Feature Distributions
-![Numerical Feature Distributions](results/numerical_feature_distributions.png)
-
+![Numerical Feature Distributions](results/numerical_feature_distribution.png)
 ### Features vs Target
 ![Features vs Target](results/features_vs_target.png.jpeg)
 
